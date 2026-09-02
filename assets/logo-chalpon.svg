@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" role="img" aria-labelledby="title desc">
+<title id="title">Agua CHALPON</title><desc id="desc">Logotipo vectorial de Agua CHALPON con montañas, sol y ola.</desc>
+<defs>
+  <linearGradient id="wave" x1="0" x2="1"><stop offset="0" stop-color="#11b9ef"/><stop offset="1" stop-color="#0870df"/></linearGradient>
+  <linearGradient id="green" x1="0" x2="1"><stop offset="0" stop-color="#68d544"/><stop offset="1" stop-color="#2fb751"/></linearGradient>
+</defs>
+<circle cx="420" cy="42" r="25" fill="#ffd523"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M190 80 250 26 306 72 350 38 420 92" stroke="#0975de" stroke-width="15"/>
+  <path d="M213 80 250 48 270 68 289 60 309 77" stroke="#fff" stroke-width="7" opacity=".95"/>
+  <path d="M302 78 350 57 393 87" stroke="#fff" stroke-width="7" opacity=".95"/>
+  <path d="M170 104c82-44 214-34 300 6 38 18 82 21 118 3-45 49-113 56-185 34-86-26-155-28-233 7 24-26 31-38 0-50Z" fill="url(#wave)" stroke="none"/>
+  <path d="M208 92c74-29 160-24 238 11 26 12 53 17 81 15-41 18-79 18-122 5-78-24-134-25-197-4 18-13 19-19 0-27Z" fill="url(#green)" stroke="none"/>
+</g>
+<text x="110" y="145" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="74" fill="#075aa9">Agua</text>
+<text x="240" y="188" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="76" letter-spacing="1" fill="#ef0c75">CHALPON</text>
+<text x="247" y="214" font-family="Arial, sans-serif" font-weight="700" font-size="18" letter-spacing="3" fill="#0b4c91">AGUA DE MESA ENVASADA</text>
+</svg>
